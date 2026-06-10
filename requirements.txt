@@ -10,4 +10,4 @@ pyyaml
 joblib
 torch
 tqdm
-EOF
+EOFpyarrow
